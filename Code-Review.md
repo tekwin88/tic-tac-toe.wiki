@@ -42,7 +42,7 @@
 - [X] display messages in HTML, not using `alert()`
 
 ## Bonus
-- [X] displays current turn
+- [ ] displays current turn
 - [X] able to detect wins
 - [X] win detection uses a helpful parameterized function
 - [ ] includes a simple AI
